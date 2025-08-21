@@ -1,0 +1,24 @@
+.heading{
+  text-align: center;
+  color: coral;
+}
+
+.about-me{
+  padding: 10px;
+  color: aqua;
+}
+
+.fav-thing{
+  padding: 10px;
+  color: blue;
+}
+
+.fav-thing-abt-react{
+  padding: 10px;
+  color: cadetblue;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+}
